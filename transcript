@@ -1,0 +1,370 @@
+# //  Questa Sim-64
+# //  Version 2025.1_2 linux_x86_64 Apr  7 2025
+# //
+# // Unpublished work. Copyright 2025 Siemens
+# //
+# // This material contains trade secrets or otherwise confidential information
+# // owned by Siemens Industry Software Inc. or its affiliates (collectively,
+# // "SISW"), or its licensors. Access to and use of this information is strictly
+# // limited as set forth in the Customer's applicable agreements with SISW.
+# //
+# // This material may not be copied, distributed, or otherwise disclosed outside
+# // of the Customer's facilities without the express written permission of SISW,
+# // and may not be used in any way not expressly authorized by SISW.
+# //
+vsim work.tb_simple_rv32
+# vsim work.tb_simple_rv32 
+# Start time: 13:00:57 on Oct 01,2025
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# Loading std.standard
+# Loading std.textio(body)
+# Loading ieee.std_logic_1164(body)
+# Loading ieee.numeric_std(body)
+# Loading work.tb_simple_rv32(sim)#1
+# Loading work.dffn(structural)#1
+# Loading work.mux32to1(rtl)#1
+mem load -infile dmem.hex -format hex /tb_dmem/dmem/ram
+# ** UI-Msg (Error) (suppressible): (vsim-4008) Object '/tb_dmem/dmem/ram' not found.
+# 
+
+mem load -infile dmem.hex -format hex /tb_dmem/dmem/ram
+# ** UI-Msg (Error) (suppressible): (vsim-4008) Object '/tb_dmem/dmem/ram' not found.
+# 
+mem load -infile dmem.hex -format hex /tb_simple_rv32/dmem/ram
+# ** UI-Msg (Error) (suppressible): (vsim-4008) Object '/tb_simple_rv32/dmem/ram' not found.
+# 
+
+mem load -infile dmem.hex -format hex /tb_simple_rv32/dmem/*
+# ** UI-Msg (Error) (suppressible): (vsim-4008) Object '/tb_simple_rv32/dmem/*' not found.
+# 
+mem load -infile dmem.hex -format hex /tb_simple_rv32/
+# ** UI-Msg (Error): (vsim-3664) No memory object found in '/tb_simple_rv32/'.
+# 
+mem load -infile dmem.hex -format hex /tb_simple_rv32/mem
+# ** UI-Msg (Error) (suppressible): (vsim-4008) Object '/tb_simple_rv32/mem' not found.
+# 
+mem load -infile dmem.hex -format hex /tb_simple_rv32/ram
+# ** UI-Msg (Error) (suppressible): (vsim-4008) Object '/tb_simple_rv32/ram' not found.
+# 
+mem load -infile dmem.hex -format hex /tb_simple_rv32/dut/dmem/ram
+# ** UI-Msg (Error) (suppressible): (vsim-4008) Object '/tb_simple_rv32/dut/dmem/ram' not found.
+# 
+list objects /tb_simple_rv32/*
+# objects /tb_simple_rv32/*
+
+mem load -infile dmem.hex -format hex /tb_simple_rv32/dut/dmem/ram
+# ** UI-Msg (Error) (suppressible): (vsim-4008) Object '/tb_simple_rv32/dut/dmem/ram' not found.
+# 
+
+quit -sim
+# End time: 13:04:32 on Oct 01,2025, Elapsed time: 0:03:35
+# Errors: 0, Warnings: 0
+vcom -reportprogress 300 -work work /home/cjhoy/cpre381/Lab2/Lab2/Extenders/zero_ext12.vhd
+# QuestaSim-64 vcom 2025.1_2 Compiler 2025.04 Apr  7 2025
+# Start time: 13:05:05 on Oct 01,2025
+# vcom -reportprogress 300 -work work /home/cjhoy/cpre381/Lab2/Lab2/Extenders/zero_ext12.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Compiling entity zero_ext12
+# -- Compiling architecture rtl of zero_ext12
+# End time: 13:05:05 on Oct 01,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+vcom -reportprogress 300 -work work /home/cjhoy/cpre381/Lab2/Lab2/Extenders/sign_ext12.vhd
+# QuestaSim-64 vcom 2025.1_2 Compiler 2025.04 Apr  7 2025
+# Start time: 13:05:05 on Oct 01,2025
+# vcom -reportprogress 300 -work work /home/cjhoy/cpre381/Lab2/Lab2/Extenders/sign_ext12.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Compiling entity sign_ext12
+# -- Compiling architecture rtl of sign_ext12
+# End time: 13:05:05 on Oct 01,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+vcom -reportprogress 300 -work work /home/cjhoy/cpre381/Lab2/Lab2/Extenders/tb_extenders.vhd
+# QuestaSim-64 vcom 2025.1_2 Compiler 2025.04 Apr  7 2025
+# Start time: 13:05:05 on Oct 01,2025
+# vcom -reportprogress 300 -work work /home/cjhoy/cpre381/Lab2/Lab2/Extenders/tb_extenders.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Compiling entity tb_extenders
+# -- Compiling architecture sim of tb_extenders
+# -- Loading entity sign_ext12
+# -- Loading entity zero_ext12
+# End time: 13:05:05 on Oct 01,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+vcom -reportprogress 300 -work work /home/cjhoy/cpre381/Lab2/Lab2/Memory/tb_dmem.vhd
+# QuestaSim-64 vcom 2025.1_2 Compiler 2025.04 Apr  7 2025
+# Start time: 13:05:08 on Oct 01,2025
+# vcom -reportprogress 300 -work work /home/cjhoy/cpre381/Lab2/Lab2/Memory/tb_dmem.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Compiling entity tb_dmem
+# -- Compiling architecture sim of tb_dmem
+# -- Loading entity mem
+# End time: 13:05:08 on Oct 01,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+vcom -reportprogress 300 -work work /home/cjhoy/cpre381/Lab2/Lab2/Memory/mem.vhd
+# QuestaSim-64 vcom 2025.1_2 Compiler 2025.04 Apr  7 2025
+# Start time: 13:05:08 on Oct 01,2025
+# vcom -reportprogress 300 -work work /home/cjhoy/cpre381/Lab2/Lab2/Memory/mem.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Compiling entity mem
+# -- Compiling architecture rtl of mem
+# End time: 13:05:08 on Oct 01,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+vcom -reportprogress 300 -work work /home/cjhoy/cpre381/Lab2/Lab2/MyFirstRISC-VDataPath/tb_MyFirstRiscvDatapath.vhd
+# QuestaSim-64 vcom 2025.1_2 Compiler 2025.04 Apr  7 2025
+# Start time: 13:05:15 on Oct 01,2025
+# vcom -reportprogress 300 -work work /home/cjhoy/cpre381/Lab2/Lab2/MyFirstRISC-VDataPath/tb_MyFirstRiscvDatapath.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Compiling entity tb_MyFirstRiscvDatapath
+# -- Compiling architecture sim of tb_MyFirstRiscvDatapath
+# -- Loading entity MyFirstRiscvDatapath
+# End time: 13:05:15 on Oct 01,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+vcom -reportprogress 300 -work work /home/cjhoy/cpre381/Lab2/Lab2/MyFirstRISC-VDataPath/MyFirstRiscvDatapath.vhd
+# QuestaSim-64 vcom 2025.1_2 Compiler 2025.04 Apr  7 2025
+# Start time: 13:05:15 on Oct 01,2025
+# vcom -reportprogress 300 -work work /home/cjhoy/cpre381/Lab2/Lab2/MyFirstRISC-VDataPath/MyFirstRiscvDatapath.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Compiling entity MyFirstRiscvDatapath
+# -- Compiling architecture structural of MyFirstRiscvDatapath
+# -- Loading package NUMERIC_STD
+# -- Loading entity regfile
+# -- Loading entity mux2_32
+# -- Loading entity alu_addsub
+# End time: 13:05:15 on Oct 01,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+vcom -reportprogress 300 -work work /home/cjhoy/cpre381/Lab2/Lab2/MySecondRISC-VDataPath/tb_simple_rv32.vhd
+# QuestaSim-64 vcom 2025.1_2 Compiler 2025.04 Apr  7 2025
+# Start time: 13:05:19 on Oct 01,2025
+# vcom -reportprogress 300 -work work /home/cjhoy/cpre381/Lab2/Lab2/MySecondRISC-VDataPath/tb_simple_rv32.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Compiling entity tb_simple_rv32
+# -- Compiling architecture sim of tb_simple_rv32
+# -- Loading entity simple_rv32
+# End time: 13:05:20 on Oct 01,2025, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+vcom -reportprogress 300 -work work /home/cjhoy/cpre381/Lab2/Lab2/MySecondRISC-VDataPath/simple_rv32.vhd
+# QuestaSim-64 vcom 2025.1_2 Compiler 2025.04 Apr  7 2025
+# Start time: 13:05:20 on Oct 01,2025
+# vcom -reportprogress 300 -work work /home/cjhoy/cpre381/Lab2/Lab2/MySecondRISC-VDataPath/simple_rv32.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Compiling entity simple_rv32
+# -- Compiling architecture structural of simple_rv32
+# -- Loading entity sign_ext12
+# -- Loading entity regfile
+# -- Loading entity alu_addsub
+# -- Loading entity mem
+# End time: 13:05:20 on Oct 01,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+vcom -reportprogress 300 -work work /home/cjhoy/cpre381/Lab2/Lab2/MySecondRISC-VDataPath/alu_addsub.vhd
+# QuestaSim-64 vcom 2025.1_2 Compiler 2025.04 Apr  7 2025
+# Start time: 13:05:20 on Oct 01,2025
+# vcom -reportprogress 300 -work work /home/cjhoy/cpre381/Lab2/Lab2/MySecondRISC-VDataPath/alu_addsub.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Compiling entity alu_addsub
+# -- Compiling architecture rtl of alu_addsub
+# End time: 13:05:20 on Oct 01,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+vcom -reportprogress 300 -work work /home/cjhoy/cpre381/Lab2/Lab2/RegFile/decoder5to32.vhd
+# QuestaSim-64 vcom 2025.1_2 Compiler 2025.04 Apr  7 2025
+# Start time: 13:05:32 on Oct 01,2025
+# vcom -reportprogress 300 -work work /home/cjhoy/cpre381/Lab2/Lab2/RegFile/decoder5to32.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Compiling entity decoder5to32
+# -- Compiling architecture dataflow of decoder5to32
+# End time: 13:05:32 on Oct 01,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+vcom -reportprogress 300 -work work /home/cjhoy/cpre381/Lab2/Lab2/RegFile/dffg.vhd
+# QuestaSim-64 vcom 2025.1_2 Compiler 2025.04 Apr  7 2025
+# Start time: 13:05:32 on Oct 01,2025
+# vcom -reportprogress 300 -work work /home/cjhoy/cpre381/Lab2/Lab2/RegFile/dffg.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Compiling entity dffg
+# -- Compiling architecture mixed of dffg
+# End time: 13:05:32 on Oct 01,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+vcom -reportprogress 300 -work work /home/cjhoy/cpre381/Lab2/Lab2/RegFile/dffn.vhd
+# QuestaSim-64 vcom 2025.1_2 Compiler 2025.04 Apr  7 2025
+# Start time: 13:05:32 on Oct 01,2025
+# vcom -reportprogress 300 -work work /home/cjhoy/cpre381/Lab2/Lab2/RegFile/dffn.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Compiling entity dffn
+# -- Compiling architecture structural of dffn
+# -- Loading entity dffg
+# End time: 13:05:32 on Oct 01,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+vcom -reportprogress 300 -work work /home/cjhoy/cpre381/Lab2/Lab2/RegFile/mux32to1.vhd
+# QuestaSim-64 vcom 2025.1_2 Compiler 2025.04 Apr  7 2025
+# Start time: 13:05:32 on Oct 01,2025
+# vcom -reportprogress 300 -work work /home/cjhoy/cpre381/Lab2/Lab2/RegFile/mux32to1.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Compiling entity mux32to1
+# -- Compiling architecture rtl of mux32to1
+# End time: 13:05:32 on Oct 01,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+vcom -reportprogress 300 -work work /home/cjhoy/cpre381/Lab2/Lab2/RegFile/regfile.vhd
+# QuestaSim-64 vcom 2025.1_2 Compiler 2025.04 Apr  7 2025
+# Start time: 13:05:32 on Oct 01,2025
+# vcom -reportprogress 300 -work work /home/cjhoy/cpre381/Lab2/Lab2/RegFile/regfile.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Compiling entity regfile
+# -- Compiling architecture structural of regfile
+# -- Loading entity decoder5to32
+# -- Loading entity dffn
+# -- Loading entity mux32to1
+# End time: 13:05:32 on Oct 01,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+vcom -reportprogress 300 -work work /home/cjhoy/cpre381/Lab2/Lab2/RegFile/tb_decoder5to32.vhd
+# QuestaSim-64 vcom 2025.1_2 Compiler 2025.04 Apr  7 2025
+# Start time: 13:05:32 on Oct 01,2025
+# vcom -reportprogress 300 -work work /home/cjhoy/cpre381/Lab2/Lab2/RegFile/tb_decoder5to32.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Compiling entity tb_decoder5to32
+# -- Compiling architecture sim of tb_decoder5to32
+# -- Loading entity decoder5to32
+# End time: 13:05:32 on Oct 01,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+vcom -reportprogress 300 -work work /home/cjhoy/cpre381/Lab2/Lab2/RegFile/tb_dffg.vhd
+# QuestaSim-64 vcom 2025.1_2 Compiler 2025.04 Apr  7 2025
+# Start time: 13:05:32 on Oct 01,2025
+# vcom -reportprogress 300 -work work /home/cjhoy/cpre381/Lab2/Lab2/RegFile/tb_dffg.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Compiling entity tb_dffg
+# -- Compiling architecture behavior of tb_dffg
+# End time: 13:05:32 on Oct 01,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+vcom -reportprogress 300 -work work /home/cjhoy/cpre381/Lab2/Lab2/RegFile/tb_dffn.vhd
+# QuestaSim-64 vcom 2025.1_2 Compiler 2025.04 Apr  7 2025
+# Start time: 13:05:32 on Oct 01,2025
+# vcom -reportprogress 300 -work work /home/cjhoy/cpre381/Lab2/Lab2/RegFile/tb_dffn.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Compiling entity tb_dffn
+# -- Compiling architecture sim of tb_dffn
+# -- Loading entity dffn
+# End time: 13:05:33 on Oct 01,2025, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+vcom -reportprogress 300 -work work /home/cjhoy/cpre381/Lab2/Lab2/RegFile/tb_mux32to1.vhd
+# QuestaSim-64 vcom 2025.1_2 Compiler 2025.04 Apr  7 2025
+# Start time: 13:05:33 on Oct 01,2025
+# vcom -reportprogress 300 -work work /home/cjhoy/cpre381/Lab2/Lab2/RegFile/tb_mux32to1.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Compiling entity tb_mux32to1
+# -- Compiling architecture sim of tb_mux32to1
+# -- Loading entity mux32to1
+# End time: 13:05:33 on Oct 01,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+vcom -reportprogress 300 -work work /home/cjhoy/cpre381/Lab2/Lab2/RegFile/tb_regfile.vhd
+# QuestaSim-64 vcom 2025.1_2 Compiler 2025.04 Apr  7 2025
+# Start time: 13:05:33 on Oct 01,2025
+# vcom -reportprogress 300 -work work /home/cjhoy/cpre381/Lab2/Lab2/RegFile/tb_regfile.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Compiling entity tb_regfile
+# -- Compiling architecture sim of tb_regfile
+# -- Loading entity regfile
+# End time: 13:05:33 on Oct 01,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+vsim work.tb_simple_rv32
+# vsim work.tb_simple_rv32 
+# Start time: 13:05:44 on Oct 01,2025
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# Loading std.standard
+# Loading std.textio(body)
+# Loading ieee.std_logic_1164(body)
+# Loading ieee.numeric_std(body)
+# Loading work.tb_simple_rv32(sim)#1
+# Loading work.dffn(structural)#1
+# Loading work.mux32to1(rtl)#1
+mem load -infile dmem.hex -format hex /tb_simple_rv32/dut/dmem/ram
+# ** UI-Msg (Error) (suppressible): (vsim-4008) Object '/tb_simple_rv32/dut/dmem/ram' not found.
+# 
+mem load -infile dmem.hex -format hex /tb_simple_rv32/uut/dmem/ram
+add wave -position insertpoint  \
+sim:/tb_simple_rv32/clk \
+sim:/tb_simple_rv32/rst \
+sim:/tb_simple_rv32/alu_src \
+sim:/tb_simple_rv32/reg_write \
+sim:/tb_simple_rv32/mem_write \
+sim:/tb_simple_rv32/mem_to_reg \
+sim:/tb_simple_rv32/alu_op \
+sim:/tb_simple_rv32/rs1 \
+sim:/tb_simple_rv32/rs2 \
+sim:/tb_simple_rv32/rd \
+sim:/tb_simple_rv32/imm12 \
+sim:/tb_simple_rv32/CLK_PERIOD
+add wave -position insertpoint  \
+sim:/tb_simple_rv32/uut/rs1_data \
+sim:/tb_simple_rv32/uut/rs2_data \
+sim:/tb_simple_rv32/uut/imm32 \
+sim:/tb_simple_rv32/uut/alu_b \
+sim:/tb_simple_rv32/uut/alu_result \
+sim:/tb_simple_rv32/uut/mem_q \
+sim:/tb_simple_rv32/uut/wb_data
+run 2000
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 0 ns  Iteration: 0  Instance: /tb_simple_rv32/uut/dmem
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 0 ns  Iteration: 0  Instance: /tb_simple_rv32/uut/rf/mux2
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 0 ns  Iteration: 0  Instance: /tb_simple_rv32/uut/rf/mux1
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 0 ns  Iteration: 2  Instance: /tb_simple_rv32/uut/dmem
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 0 ns  Iteration: 2  Instance: /tb_simple_rv32/uut/rf/mux1
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 0 ns  Iteration: 2  Instance: /tb_simple_rv32/uut/rf/mux2
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 0 ns  Iteration: 4  Instance: /tb_simple_rv32/uut/rf/mux1
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 0 ns  Iteration: 4  Instance: /tb_simple_rv32/uut/rf/mux2
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 40 ns  Iteration: 5  Instance: /tb_simple_rv32/uut/dmem

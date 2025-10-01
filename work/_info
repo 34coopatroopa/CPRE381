@@ -1,0 +1,1070 @@
+m255
+K4
+z2
+Z0 !s12c _opt
+Z1 !s99 nomlopt
+R0
+R1
+R0
+R1
+Z2 !s12c _opt2
+R1
+Z3 !s12c _opt1
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R3
+R1
+R3
+R1
+R3
+R1
+R3
+R1
+R3
+R1
+R0
+R1
+R2
+R1
+R3
+R1
+R3
+R1
+R3
+R1
+R0
+R1
+R0
+R1
+R2
+R1
+R3
+R1
+R3
+R1
+R0
+R1
+R0
+R1
+!s11e vcom 2025.1_2 2025.04, Apr  7 2025
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z4 d/home/cjhoy/cpre381/Lab2/Lab2
+T_opt
+!s110 1759340077
+V?_Yb^26X`fR2D5kai7:U80
+Z5 04 14 3 work tb_simple_rv32 sim 1
+=1-000ae431a4f1-68dd662d-7bc41-15bcc
+R1
+Z6 !s12f OEM100
+Z7 !s12b OEM100
+Z8 !s124 OEM100
+Z9 !s135 nogc
+o-quiet -auto_acc_if_foreign -work work
+Z10 tCvgOpt 0
+n@_opt
+Z11 OL;O;2025.1_2;82
+R4
+T_opt1
+!s110 1758738043
+VYTfColQdL^DJG15fZU?U21
+04 12 3 work tb_extenders sim 1
+=1-000ae431a4f1-68d4367a-d88f7-58c1
+R1
+R6
+R7
+R8
+R9
+Z12 o-quiet -auto_acc_if_foreign -work work +acc
+R10
+n@_opt1
+R11
+R4
+T_opt2
+!s110 1758739207
+VkX7[DZ?5cA9L;[VWb:RLa2
+R5
+=1-000ae431a4f1-68d43b06-dd21d-680e
+R1
+R6
+R7
+R8
+R9
+R12
+R10
+n@_opt2
+R11
+R4
+Ealu_addsub
+Z13 w1758728234
+Z14 DPx4 ieee 11 numeric_std 0 22 aU^R8eGcicLcUFIaBQSL>3
+Z15 DPx3 std 6 textio 0 22 zE1`LPoLg^DX3Oz^4Fj1K3
+Z16 DPx4 ieee 14 std_logic_1164 0 22 cVAk:aDinOX8^VGI1ekP<3
+!i122 464
+R4
+Z17 8/home/cjhoy/cpre381/Lab2/Lab2/MySecondRISC-VDataPath/alu_addsub.vhd
+Z18 F/home/cjhoy/cpre381/Lab2/Lab2/MySecondRISC-VDataPath/alu_addsub.vhd
+l0
+L5 1
+Vk<V6j=[2DdWSA0:o]7NYm1
+!s100 Dg;Vl5SZ_I8jYYzY2jRJk3
+Z19 OL;C;2025.1_2;82
+32
+Z20 !s110 1759341920
+!i10b 1
+Z21 !s108 1759341920.000000
+Z22 !s90 -reportprogress|300|-work|work|/home/cjhoy/cpre381/Lab2/Lab2/MySecondRISC-VDataPath/alu_addsub.vhd|
+Z23 !s107 /home/cjhoy/cpre381/Lab2/Lab2/MySecondRISC-VDataPath/alu_addsub.vhd|
+!i113 0
+Z24 o-work work
+Z25 tExplicit 1 CvgOpt 0
+Artl
+R14
+R15
+R16
+Z26 DEx4 work 10 alu_addsub 0 22 k<V6j=[2DdWSA0:o]7NYm1
+!i122 464
+l16
+L14 8
+V6i;;n8YBO8=^SES6jcI8i3
+!s100 HOP_[:eO8?Ql59Blf^9EL3
+R19
+32
+R20
+!i10b 1
+R21
+R22
+R23
+!i113 0
+R24
+R25
+Edecoder5to32
+Z27 w1758309004
+R15
+R16
+!i122 465
+R4
+Z28 8/home/cjhoy/cpre381/Lab2/Lab2/RegFile/decoder5to32.vhd
+Z29 F/home/cjhoy/cpre381/Lab2/Lab2/RegFile/decoder5to32.vhd
+l0
+L4 1
+V@f<QTHGObB`jX9>OeFJng1
+!s100 FZCFQ5zgJ^501hXY1D]cV1
+R19
+32
+Z30 !s110 1759341932
+!i10b 1
+Z31 !s108 1759341932.000000
+Z32 !s90 -reportprogress|300|-work|work|/home/cjhoy/cpre381/Lab2/Lab2/RegFile/decoder5to32.vhd|
+Z33 !s107 /home/cjhoy/cpre381/Lab2/Lab2/RegFile/decoder5to32.vhd|
+!i113 0
+R24
+R25
+Adataflow
+R15
+R16
+Z34 DEx4 work 12 decoder5to32 0 22 @f<QTHGObB`jX9>OeFJng1
+!i122 465
+l13
+L12 45
+V=BB2GcZ_Gdfeg]^;?<N3?3
+!s100 J<=09hNT3:6TL?8jDG4;=2
+R19
+32
+R30
+!i10b 1
+R31
+R32
+R33
+!i113 0
+R24
+R25
+Edffg
+Z35 w1756242071
+R15
+R16
+!i122 466
+R4
+Z36 8/home/cjhoy/cpre381/Lab2/Lab2/RegFile/dffg.vhd
+Z37 F/home/cjhoy/cpre381/Lab2/Lab2/RegFile/dffg.vhd
+l0
+Z38 L23 1
+V<]b9Vm3e`GAN;Cnj:57L>2
+!s100 T4gcXQGMCgKJbn8XhBM;b0
+R19
+32
+R30
+!i10b 1
+R31
+Z39 !s90 -reportprogress|300|-work|work|/home/cjhoy/cpre381/Lab2/Lab2/RegFile/dffg.vhd|
+Z40 !s107 /home/cjhoy/cpre381/Lab2/Lab2/RegFile/dffg.vhd|
+!i113 0
+R24
+R25
+Amixed
+R15
+R16
+Z41 DEx4 work 4 dffg 0 22 <]b9Vm3e`GAN;Cnj:57L>2
+!i122 466
+l37
+L33 29
+V`CHXPZKVEek`3gFWL_zFm2
+!s100 iOdlTUid@@]UimFK_53^C1
+R19
+32
+R30
+!i10b 1
+R31
+R39
+R40
+!i113 0
+R24
+R25
+Edffn
+Z42 w1757525362
+R15
+R16
+!i122 467
+R4
+Z43 8/home/cjhoy/cpre381/Lab2/Lab2/RegFile/dffn.vhd
+Z44 F/home/cjhoy/cpre381/Lab2/Lab2/RegFile/dffn.vhd
+l0
+L4 1
+Vk]8P?gWQ3h67Acm3;Czc31
+!s100 QO<QE1EDm??JlH<0P]QF<3
+R19
+32
+R30
+!i10b 1
+R31
+Z45 !s90 -reportprogress|300|-work|work|/home/cjhoy/cpre381/Lab2/Lab2/RegFile/dffn.vhd|
+Z46 !s107 /home/cjhoy/cpre381/Lab2/Lab2/RegFile/dffn.vhd|
+!i113 0
+R24
+R25
+Astructural
+R41
+R15
+R16
+Z47 DEx4 work 4 dffn 0 22 k]8P?gWQ3h67Acm3;Czc31
+!i122 467
+l18
+L17 13
+VIRD:T6kBfU6zRHG<;[T7U0
+!s100 [j[i;QzRm8V6;QBW4`Z:A0
+R19
+32
+R30
+!i10b 1
+R31
+R45
+R46
+!i113 0
+R24
+R25
+Emem
+R35
+R14
+R15
+R16
+!i122 459
+R4
+Z48 8/home/cjhoy/cpre381/Lab2/Lab2/Memory/mem.vhd
+Z49 F/home/cjhoy/cpre381/Lab2/Lab2/Memory/mem.vhd
+l0
+L8 1
+Vl8<PCiN;cU;BN3M[A<;IE3
+!s100 fRlcaiTJZJ1H;nZh;8=LI3
+R19
+32
+Z50 !s110 1759341908
+!i10b 1
+Z51 !s108 1759341908.000000
+Z52 !s90 -reportprogress|300|-work|work|/home/cjhoy/cpre381/Lab2/Lab2/Memory/mem.vhd|
+Z53 !s107 /home/cjhoy/cpre381/Lab2/Lab2/Memory/mem.vhd|
+!i113 0
+R24
+R25
+Artl
+R14
+R15
+R16
+Z54 DEx4 work 3 mem 0 22 l8<PCiN;cU;BN3M[A<;IE3
+!i122 459
+l37
+L27 24
+V`6^NbPhKNmSBg:`:Un8;g3
+!s100 OI8_3><BhDkT3l3n8`OXd3
+R19
+32
+R50
+!i10b 1
+R51
+R52
+R53
+!i113 0
+R24
+R25
+Emux2_32
+Z55 w1758728259
+R15
+R16
+!i122 428
+R4
+Z56 8/home/cjhoy/cpre381/Lab2/Lab2/mux2_32.vhd
+Z57 F/home/cjhoy/cpre381/Lab2/Lab2/mux2_32.vhd
+l0
+L4 1
+Vz[JXiIQh8Fac48]I6l`dT3
+!s100 iY6Kz?8;EYRNZDdS_UbHJ3
+R19
+32
+Z58 !s110 1759339667
+!i10b 1
+Z59 !s108 1759339666.000000
+Z60 !s90 -reportprogress|300|-work|work|/home/cjhoy/cpre381/Lab2/Lab2/mux2_32.vhd|
+Z61 !s107 /home/cjhoy/cpre381/Lab2/Lab2/mux2_32.vhd|
+!i113 0
+R24
+R25
+Artl
+R15
+R16
+Z62 DEx4 work 7 mux2_32 0 22 z[JXiIQh8Fac48]I6l`dT3
+!i122 428
+l14
+L13 4
+VMlDnQJ6:ITHJHkbCz4cHA2
+!s100 FRPOdNeL3Vz5Sa3j<N?X92
+R19
+32
+R58
+!i10b 1
+R59
+R60
+R61
+!i113 0
+R24
+R25
+Emux32to1
+Z63 w1758587569
+R14
+R15
+R16
+!i122 468
+R4
+Z64 8/home/cjhoy/cpre381/Lab2/Lab2/RegFile/mux32to1.vhd
+Z65 F/home/cjhoy/cpre381/Lab2/Lab2/RegFile/mux32to1.vhd
+l0
+L5 1
+V<AGTh1DH2S_KLI]9@V9bm0
+!s100 ?[dba11kfPeN64CFYXgDz0
+R19
+32
+R30
+!i10b 1
+R31
+Z66 !s90 -reportprogress|300|-work|work|/home/cjhoy/cpre381/Lab2/Lab2/RegFile/mux32to1.vhd|
+Z67 !s107 /home/cjhoy/cpre381/Lab2/Lab2/RegFile/mux32to1.vhd|
+!i113 0
+R24
+R25
+Artl
+R14
+R15
+R16
+Z68 DEx4 work 8 mux32to1 0 22 <AGTh1DH2S_KLI]9@V9bm0
+!i122 468
+l16
+L13 12
+VWX53iWD<N]P5X<IRTSd][2
+!s100 SF;dBL0Aeh[3MHXenRT8U3
+R19
+32
+R30
+!i10b 1
+R31
+R66
+R67
+!i113 0
+R24
+R25
+Emyfirstriscvdatapath
+Z69 w1758728495
+R15
+R16
+!i122 461
+R4
+Z70 8/home/cjhoy/cpre381/Lab2/Lab2/MyFirstRISC-VDataPath/MyFirstRiscvDatapath.vhd
+Z71 F/home/cjhoy/cpre381/Lab2/Lab2/MyFirstRISC-VDataPath/MyFirstRiscvDatapath.vhd
+l0
+L4 1
+V:LR>iS<6klQXJKBH_97HZ0
+!s100 ikQZ6N4h1:AjeTmkG[okb1
+R19
+32
+Z72 !s110 1759341915
+!i10b 1
+Z73 !s108 1759341915.000000
+Z74 !s90 -reportprogress|300|-work|work|/home/cjhoy/cpre381/Lab2/Lab2/MyFirstRISC-VDataPath/MyFirstRiscvDatapath.vhd|
+Z75 !s107 /home/cjhoy/cpre381/Lab2/Lab2/MyFirstRISC-VDataPath/MyFirstRiscvDatapath.vhd|
+!i113 0
+R24
+R25
+Astructural
+R26
+R62
+R14
+Z76 DEx4 work 7 regfile 0 22 J3Z6QGAVHnYmKoigLBTB_1
+R15
+R16
+Z77 DEx4 work 20 myfirstriscvdatapath 0 22 :LR>iS<6klQXJKBH_97HZ0
+!i122 461
+l31
+L27 39
+VSBKUG`f9:n]e[Vdm^16ZH2
+!s100 el:0DH^inI4b[4YVn0;^02
+R19
+32
+R72
+!i10b 1
+R73
+R74
+R75
+!i113 0
+R24
+R25
+Eregfile
+Z78 w1758590291
+R14
+R15
+R16
+!i122 469
+R4
+Z79 8/home/cjhoy/cpre381/Lab2/Lab2/RegFile/regfile.vhd
+Z80 F/home/cjhoy/cpre381/Lab2/Lab2/RegFile/regfile.vhd
+l0
+L5 1
+VJ3Z6QGAVHnYmKoigLBTB_1
+!s100 hU47]^`Cf<ZT[4Q`_^?_`0
+R19
+32
+R30
+!i10b 1
+R31
+Z81 !s90 -reportprogress|300|-work|work|/home/cjhoy/cpre381/Lab2/Lab2/RegFile/regfile.vhd|
+Z82 !s107 /home/cjhoy/cpre381/Lab2/Lab2/RegFile/regfile.vhd|
+!i113 0
+R24
+R25
+Astructural
+R68
+R47
+R34
+R14
+R15
+R16
+R76
+!i122 469
+l25
+L19 57
+VMRSDVzKW;YeF4bTEJg1dQ1
+!s100 ljI<3o6[6VEBf9Ke23JPR1
+R19
+32
+R30
+!i10b 1
+R31
+R81
+R82
+!i113 0
+R24
+R25
+Esign_ext12
+Z83 w1758737908
+R14
+R15
+R16
+!i122 456
+R4
+Z84 8/home/cjhoy/cpre381/Lab2/Lab2/Extenders/sign_ext12.vhd
+Z85 F/home/cjhoy/cpre381/Lab2/Lab2/Extenders/sign_ext12.vhd
+l0
+L5 1
+V27QdW:b5FIVYP=76U:aIb1
+!s100 >k0D38BVBS]I3MPYJicVl3
+R19
+32
+Z86 !s110 1759341905
+!i10b 1
+Z87 !s108 1759341905.000000
+Z88 !s90 -reportprogress|300|-work|work|/home/cjhoy/cpre381/Lab2/Lab2/Extenders/sign_ext12.vhd|
+Z89 !s107 /home/cjhoy/cpre381/Lab2/Lab2/Extenders/sign_ext12.vhd|
+!i113 0
+R24
+R25
+Artl
+R14
+R15
+R16
+Z90 DEx4 work 10 sign_ext12 0 22 27QdW:b5FIVYP=76U:aIb1
+!i122 456
+l13
+L12 4
+V>g@E7m^c_I766kTkFNo[I1
+!s100 jTXVVK1`@bgg9M8:NaNb21
+R19
+32
+R86
+!i10b 1
+R87
+R88
+R89
+!i113 0
+R24
+R25
+Esimple_rv32
+Z91 w1759339926
+R14
+R15
+R16
+!i122 463
+R4
+Z92 8/home/cjhoy/cpre381/Lab2/Lab2/MySecondRISC-VDataPath/simple_rv32.vhd
+Z93 F/home/cjhoy/cpre381/Lab2/Lab2/MySecondRISC-VDataPath/simple_rv32.vhd
+l0
+L5 1
+V1>H8aYM9Y^N??OQ8?Z6oo0
+!s100 b?m@e6jHG[gDUSh8j_he<1
+R19
+32
+R20
+!i10b 1
+R21
+Z94 !s90 -reportprogress|300|-work|work|/home/cjhoy/cpre381/Lab2/Lab2/MySecondRISC-VDataPath/simple_rv32.vhd|
+Z95 !s107 /home/cjhoy/cpre381/Lab2/Lab2/MySecondRISC-VDataPath/simple_rv32.vhd|
+!i113 0
+R24
+R25
+Astructural
+R54
+R26
+R76
+R90
+R14
+R15
+R16
+Z96 DEx4 work 11 simple_rv32 0 22 1>H8aYM9Y^N??OQ8?Z6oo0
+!i122 463
+l33
+L27 67
+VEiDX9]`L37AHd`jU5fVdE0
+!s100 cVV?n=@Y6gKmJn6b9o?TJ2
+R19
+32
+R20
+!i10b 1
+R21
+R94
+R95
+!i113 0
+R24
+R25
+Etb_decoder5to32
+Z97 w1758309113
+R14
+R15
+R16
+!i122 470
+R4
+Z98 8/home/cjhoy/cpre381/Lab2/Lab2/RegFile/tb_decoder5to32.vhd
+Z99 F/home/cjhoy/cpre381/Lab2/Lab2/RegFile/tb_decoder5to32.vhd
+l0
+L5 1
+VFVK=IO2@5mDE2nM??d2Tk0
+!s100 0L_Pd7V^Zh]C;b@V`4O^62
+R19
+32
+R30
+!i10b 1
+R31
+Z100 !s90 -reportprogress|300|-work|work|/home/cjhoy/cpre381/Lab2/Lab2/RegFile/tb_decoder5to32.vhd|
+Z101 !s107 /home/cjhoy/cpre381/Lab2/Lab2/RegFile/tb_decoder5to32.vhd|
+!i113 0
+R24
+R25
+Asim
+R34
+R14
+R15
+R16
+DEx4 work 15 tb_decoder5to32 0 22 FVK=IO2@5mDE2nM??d2Tk0
+!i122 470
+l12
+L8 33
+VPfLP=nAL6?d:Mazb3[9RG2
+!s100 eQCl1ZGa^Nn9z283R=T[_3
+R19
+32
+R30
+!i10b 1
+R31
+R100
+R101
+!i113 0
+R24
+R25
+Etb_dffg
+R35
+R15
+R16
+!i122 471
+R4
+Z102 8/home/cjhoy/cpre381/Lab2/Lab2/RegFile/tb_dffg.vhd
+Z103 F/home/cjhoy/cpre381/Lab2/Lab2/RegFile/tb_dffg.vhd
+l0
+R38
+VEhC826iNlPK<H5[>Kb68Y3
+!s100 _@1Y`b4>C@@3dFKeCkFbz1
+R19
+32
+R30
+!i10b 1
+R31
+Z104 !s90 -reportprogress|300|-work|work|/home/cjhoy/cpre381/Lab2/Lab2/RegFile/tb_dffg.vhd|
+Z105 !s107 /home/cjhoy/cpre381/Lab2/Lab2/RegFile/tb_dffg.vhd|
+!i113 0
+R24
+R25
+Abehavior
+R15
+R16
+DEx4 work 7 tb_dffg 0 22 EhC826iNlPK<H5[>Kb68Y3
+!i122 471
+l45
+L27 75
+VLD2Ne7]eIUQBQzKVG@e681
+!s100 McQ;1U@Ti8TCBh>42ldW82
+R19
+32
+R30
+!i10b 1
+R31
+R104
+R105
+!i113 0
+R24
+R25
+Etb_dffn
+Z106 w1757525368
+R15
+R16
+!i122 472
+R4
+Z107 8/home/cjhoy/cpre381/Lab2/Lab2/RegFile/tb_dffn.vhd
+Z108 F/home/cjhoy/cpre381/Lab2/Lab2/RegFile/tb_dffn.vhd
+l0
+L4 1
+V7P=?2UaDeIcFcUjmD1:@[2
+!s100 <hLh3NbHF4oQ1A_Z8IQ590
+R19
+32
+Z109 !s110 1759341933
+!i10b 1
+R31
+Z110 !s90 -reportprogress|300|-work|work|/home/cjhoy/cpre381/Lab2/Lab2/RegFile/tb_dffn.vhd|
+Z111 !s107 /home/cjhoy/cpre381/Lab2/Lab2/RegFile/tb_dffn.vhd|
+!i113 0
+R24
+R25
+Asim
+R47
+R15
+R16
+DEx4 work 7 tb_dffn 0 22 7P=?2UaDeIcFcUjmD1:@[2
+!i122 472
+l16
+L7 63
+V6N_P5F[:aY86^@P53HzY11
+!s100 B8<c7nfUO^Z?;4_ezAFhi3
+R19
+32
+R109
+!i10b 1
+R31
+R110
+R111
+!i113 0
+R24
+R25
+Etb_dmem
+Z112 w1758736797
+R14
+R15
+R16
+!i122 458
+R4
+Z113 8/home/cjhoy/cpre381/Lab2/Lab2/Memory/tb_dmem.vhd
+Z114 F/home/cjhoy/cpre381/Lab2/Lab2/Memory/tb_dmem.vhd
+l0
+L5 1
+VokQAHoLeOWS<MYI4]E?l:3
+!s100 `;ZC6AZKP3e3Mlck^c]LG2
+R19
+32
+R50
+!i10b 1
+R51
+Z115 !s90 -reportprogress|300|-work|work|/home/cjhoy/cpre381/Lab2/Lab2/Memory/tb_dmem.vhd|
+Z116 !s107 /home/cjhoy/cpre381/Lab2/Lab2/Memory/tb_dmem.vhd|
+!i113 0
+R24
+R25
+Asim
+R54
+R14
+R15
+R16
+DEx4 work 7 tb_dmem 0 22 okQAHoLeOWS<MYI4]E?l:3
+!i122 458
+l23
+L8 79
+V_HK=QVz^DRcBhAFI5@NA@2
+!s100 CAN[^a6D52UHj>I4G0o>61
+R19
+32
+R50
+!i10b 1
+R51
+R115
+R116
+!i113 0
+R24
+R25
+Etb_extenders
+Z117 w1758737968
+R14
+R15
+R16
+!i122 457
+R4
+Z118 8/home/cjhoy/cpre381/Lab2/Lab2/Extenders/tb_extenders.vhd
+Z119 F/home/cjhoy/cpre381/Lab2/Lab2/Extenders/tb_extenders.vhd
+l0
+L5 1
+VJ]9i;khX7D:7:jbF`:eF93
+!s100 M4;CfoiS?nZ>IEbRcHBeG0
+R19
+32
+R86
+!i10b 1
+R87
+Z120 !s90 -reportprogress|300|-work|work|/home/cjhoy/cpre381/Lab2/Lab2/Extenders/tb_extenders.vhd|
+Z121 !s107 /home/cjhoy/cpre381/Lab2/Lab2/Extenders/tb_extenders.vhd|
+!i113 0
+R24
+R25
+Asim
+Z122 DEx4 work 10 zero_ext12 0 22 KId^:ILNc6Y;mJDL7cCd83
+R90
+R14
+R15
+R16
+DEx4 work 12 tb_extenders 0 22 J]9i;khX7D:7:jbF`:eF93
+!i122 457
+l13
+L8 41
+V>F;WdDnazl7[kF8a3`@k@3
+!s100 d1j:fjHgBzk`YO51LB^fF3
+R19
+32
+R86
+!i10b 1
+R87
+R120
+R121
+!i113 0
+R24
+R25
+Etb_mem
+Z123 w1758735634
+R14
+R15
+R16
+!i122 299
+R4
+Z124 8/home/cjhoy/cpre381/Lab2/Lab2/tb_mem.vhd
+Z125 F/home/cjhoy/cpre381/Lab2/Lab2/tb_mem.vhd
+l0
+L5 1
+VIlmEj>GP6L_ob^gBoKLbD0
+!s100 YmFgGKMY^TFDGkm:NjMQG0
+R19
+32
+Z126 !s110 1758735641
+!i10b 1
+Z127 !s108 1758735641.000000
+Z128 !s90 -reportprogress|300|-work|work|/home/cjhoy/cpre381/Lab2/Lab2/tb_mem.vhd|
+Z129 !s107 /home/cjhoy/cpre381/Lab2/Lab2/tb_mem.vhd|
+!i113 0
+R24
+R25
+Asim
+R54
+R14
+R15
+R16
+DEx4 work 6 tb_mem 0 22 IlmEj>GP6L_ob^gBoKLbD0
+!i122 299
+l17
+L8 94
+V:kL9VWnYKeJ7^0Lc[mfdI3
+!s100 SKE>L4fFTQG>3=HMiLbCc3
+R19
+32
+R126
+!i10b 1
+R127
+R128
+R129
+!i113 0
+R24
+R25
+Etb_mux32to1
+Z130 w1758587644
+R14
+R15
+R16
+!i122 473
+R4
+Z131 8/home/cjhoy/cpre381/Lab2/Lab2/RegFile/tb_mux32to1.vhd
+Z132 F/home/cjhoy/cpre381/Lab2/Lab2/RegFile/tb_mux32to1.vhd
+l0
+L5 1
+VSOXW>NhiYBkYIlX^25czS3
+!s100 CSk8I<5Sl4[:^@bYXP05R3
+R19
+32
+R109
+!i10b 1
+Z133 !s108 1759341933.000000
+Z134 !s90 -reportprogress|300|-work|work|/home/cjhoy/cpre381/Lab2/Lab2/RegFile/tb_mux32to1.vhd|
+Z135 !s107 /home/cjhoy/cpre381/Lab2/Lab2/RegFile/tb_mux32to1.vhd|
+!i113 0
+R24
+R25
+Asim
+R68
+R14
+R15
+R16
+DEx4 work 11 tb_mux32to1 0 22 SOXW>NhiYBkYIlX^25czS3
+!i122 473
+l46
+L8 96
+VRbSE7`0fG7JSH<lBILgSZ0
+!s100 ^ZD5Rd897gR<H7ef?]K]@0
+R19
+32
+R109
+!i10b 1
+R133
+R134
+R135
+!i113 0
+R24
+R25
+Etb_myfirstriscvdatapath
+Z136 w1758728985
+R14
+R15
+R16
+!i122 460
+R4
+Z137 8/home/cjhoy/cpre381/Lab2/Lab2/MyFirstRISC-VDataPath/tb_MyFirstRiscvDatapath.vhd
+Z138 F/home/cjhoy/cpre381/Lab2/Lab2/MyFirstRISC-VDataPath/tb_MyFirstRiscvDatapath.vhd
+l0
+L5 1
+VfLY@UKYTh<gZTC4JlH8`f0
+!s100 n[56cWi=9c>?:LW;bSeeN1
+R19
+32
+R72
+!i10b 1
+R73
+Z139 !s90 -reportprogress|300|-work|work|/home/cjhoy/cpre381/Lab2/Lab2/MyFirstRISC-VDataPath/tb_MyFirstRiscvDatapath.vhd|
+Z140 !s107 /home/cjhoy/cpre381/Lab2/Lab2/MyFirstRISC-VDataPath/tb_MyFirstRiscvDatapath.vhd|
+!i113 0
+R24
+R25
+Asim
+R77
+R14
+R15
+R16
+DEx4 work 23 tb_myfirstriscvdatapath 0 22 fLY@UKYTh<gZTC4JlH8`f0
+!i122 460
+l25
+Z141 L8 118
+VXHm2]=:SUaMHOjdJ^o:1U3
+!s100 bYBk_BYo;E^NWA3IT9GjW1
+R19
+32
+R72
+!i10b 1
+R73
+R139
+R140
+!i113 0
+R24
+R25
+Etb_regfile
+Z142 w1758590082
+R14
+R15
+R16
+!i122 474
+R4
+Z143 8/home/cjhoy/cpre381/Lab2/Lab2/RegFile/tb_regfile.vhd
+Z144 F/home/cjhoy/cpre381/Lab2/Lab2/RegFile/tb_regfile.vhd
+l0
+L5 1
+VCJC8YZ60Ze:3>KWGBYU4C1
+!s100 _=Ej;5h0_LfMbG57RnhMm0
+R19
+32
+R109
+!i10b 1
+R133
+Z145 !s90 -reportprogress|300|-work|work|/home/cjhoy/cpre381/Lab2/Lab2/RegFile/tb_regfile.vhd|
+Z146 !s107 /home/cjhoy/cpre381/Lab2/Lab2/RegFile/tb_regfile.vhd|
+!i113 0
+R24
+R25
+Asim
+R76
+R14
+R15
+R16
+Z147 DEx4 work 10 tb_regfile 0 22 CJC8YZ60Ze:3>KWGBYU4C1
+!i122 474
+l16
+Z148 L8 60
+Z149 VGTH0O56<?9I67mh27R0;90
+Z150 !s100 >jOV=?g]E4goDJ9aL^zO33
+R19
+32
+R109
+!i10b 1
+R133
+R145
+R146
+!i113 0
+R24
+R25
+Etb_simple_rv32
+Z151 w1759340042
+R14
+R15
+R16
+!i122 462
+R4
+Z152 8/home/cjhoy/cpre381/Lab2/Lab2/MySecondRISC-VDataPath/tb_simple_rv32.vhd
+Z153 F/home/cjhoy/cpre381/Lab2/Lab2/MySecondRISC-VDataPath/tb_simple_rv32.vhd
+l0
+L5 1
+V7V?TXS7PKh]WbW6D_i3h=2
+!s100 `o@8ALib6`=:e=oIcBb9g1
+R19
+32
+R20
+!i10b 1
+Z154 !s108 1759341919.000000
+Z155 !s90 -reportprogress|300|-work|work|/home/cjhoy/cpre381/Lab2/Lab2/MySecondRISC-VDataPath/tb_simple_rv32.vhd|
+Z156 !s107 /home/cjhoy/cpre381/Lab2/Lab2/MySecondRISC-VDataPath/tb_simple_rv32.vhd|
+!i113 0
+R24
+R25
+Asim
+R96
+R14
+R15
+R16
+DEx4 work 14 tb_simple_rv32 0 22 7V?TXS7PKh]WbW6D_i3h=2
+!i122 462
+l21
+R141
+VfR9zOZP_9VALQ`^WF3hAK2
+!s100 2f;^1_nCh0Dd_Z0Hm8F5_2
+R19
+32
+R20
+!i10b 1
+R154
+R155
+R156
+!i113 0
+R24
+R25
+Ezero_ext12
+Z157 w1758737915
+R15
+R16
+!i122 455
+R4
+Z158 8/home/cjhoy/cpre381/Lab2/Lab2/Extenders/zero_ext12.vhd
+Z159 F/home/cjhoy/cpre381/Lab2/Lab2/Extenders/zero_ext12.vhd
+l0
+L4 1
+VKId^:ILNc6Y;mJDL7cCd83
+!s100 JVK^5FhQ<M[kRz9M_@2K62
+R19
+32
+R86
+!i10b 1
+R87
+Z160 !s90 -reportprogress|300|-work|work|/home/cjhoy/cpre381/Lab2/Lab2/Extenders/zero_ext12.vhd|
+Z161 !s107 /home/cjhoy/cpre381/Lab2/Lab2/Extenders/zero_ext12.vhd|
+!i113 0
+R24
+R25
+Artl
+R15
+R16
+R122
+!i122 455
+l12
+L11 4
+VJK_L?1XhiSPflf_8kCc]j0
+!s100 F1]EKZkS<;@D2mn[R6DET0
+R19
+32
+R86
+!i10b 1
+R87
+R160
+R161
+!i113 0
+R24
+R25
